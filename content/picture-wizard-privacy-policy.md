@@ -1,11 +1,11 @@
 ---
 title: "Picture Wizard Privacy Policy"
 url: "/picture-wizard-privacy-policy/"
-date: 2026-10-20
+date: 2026-12-23
 draft: false
 ---
 
-**Effective date: October 20, 2026**
+**Effective date: December 23, 2026**
 
 This policy explains what information **Picture Wizard**, the Android app by Brett Fitzgerald ("we", "us"), collects, how it is used and shared, and the choices you have. If you have questions, email [brettgfitzgerald@gmail.com](mailto:brettgfitzgerald@gmail.com).
 
@@ -72,13 +72,14 @@ Your data is stored on Google Cloud servers, which may be located outside your c
 
 - **Account data, content you create, favorites, credit history and reports:** until you delete your account.
 - **Purchase records:** kept after account deletion, no longer linked to you, so a purchase cannot be redeemed twice and for refund and accounting purposes.
+- **A record that an account was deleted:** a keyed one-way hash of the sign-in email address (not the address itself) and the deletion date, kept after account deletion so an account created again with the same email doesn't receive the free starter credits again.
 - **Server logs:** deleted automatically within 30 days.
 - **Analytics data:** deleted automatically at the end of the retention period set in Google Analytics.
 
 ## 7. Your choices and account deletion
 
 - You can view your images and videos in the app's gallery, and hide images you report.
-- You can delete your account and its data at any time. Follow the steps at [brettgfitzgerald.com/picture-wizard-account-deletion](/picture-wizard-account-deletion/), or in the app open **Account & help** on the Generate screen and tap **Request account deletion**. We confirm the request with you and complete it within 30 days. That page lists exactly what is deleted and what is kept.
+- You can delete your account and its data at any time. In the app, open **Account & help** on the Generate screen, tap **Delete account** and confirm; the account and its data are deleted straight away. If you can't use the app, follow the steps at [brettgfitzgerald.com/picture-wizard-account-deletion](/picture-wizard-account-deletion/); we confirm the request with you by email and complete it within 30 days. That page lists exactly what is deleted and what is kept.
 - Uninstalling the app does not delete your account.
 - To ask about, correct or get a copy of your information, email [brettgfitzgerald@gmail.com](mailto:brettgfitzgerald@gmail.com).
 
